@@ -1,0 +1,105 @@
+{
+  "test_months": 23,
+  "ensemble_R2": {
+    "Persistence": 0.5567641031832935,
+    "Climatology": 0.4765014632416663,
+    "GBM": 0.6857190941818839,
+    "GBM + neighbours": 0.6973727780029325,
+    "LSTM (5-seed ensemble)": 0.6865291499277797,
+    "ST-GNN (5-seed ensemble)": 0.7182391388754457
+  },
+  "paired_bootstrap_R2_difference": {
+    "ST-GNN (5-seed ensemble) minus LSTM (5-seed ensemble)": {
+      "mean": 0.03303930704598122,
+      "ci95": [
+        -0.005066037027264753,
+        0.08344873178079677
+      ],
+      "share_positive": 0.9555
+    },
+    "ST-GNN (5-seed ensemble) minus GBM + neighbours": {
+      "mean": 0.020665958731851012,
+      "ci95": [
+        -0.05512199014074071,
+        0.10420209591074324
+      ],
+      "share_positive": 0.678
+    },
+    "GBM + neighbours minus GBM": {
+      "mean": 0.011388808751219115,
+      "ci95": [
+        -0.011014068706683224,
+        0.031933606454694216
+      ],
+      "share_positive": 0.8605
+    }
+  },
+  "MAE_by_season": {
+    "winter (DJF)": {
+      "Persistence": 0.15740183423974305,
+      "Climatology": 0.24291754607382643,
+      "GBM": 0.14024153357867614,
+      "GBM + neighbours": 0.139998998531217,
+      "LSTM (5-seed ensemble)": 0.13943466947233285,
+      "ST-GNN (5-seed ensemble)": 0.10690988297517665
+    },
+    "pre-monsoon (MAM)": {
+      "Persistence": 0.14144153986271604,
+      "Climatology": 0.14337803871653323,
+      "GBM": 0.123973504269777,
+      "GBM + neighbours": 0.12051845374564504,
+      "LSTM (5-seed ensemble)": 0.11423986722462987,
+      "ST-GNN (5-seed ensemble)": 0.10999842296730535
+    },
+    "monsoon (JJAS)": {
+      "Persistence": 0.13496348936550379,
+      "Climatology": 0.1546811998681696,
+      "GBM": 0.1307383446422798,
+      "GBM + neighbours": 0.12183285560395188,
+      "LSTM (5-seed ensemble)": 0.1194984792548462,
+      "ST-GNN (5-seed ensemble)": 0.11064701846297649
+    },
+    "post-monsoon (ON)": {
+      "Persistence": 0.19912152849756523,
+      "Climatology": 0.18378304050561559,
+      "GBM": 0.1532042954084208,
+      "GBM + neighbours": 0.15959605881945144,
+      "LSTM (5-seed ensemble)": 0.1775818132727317,
+      "ST-GNN (5-seed ensemble)": 0.1896211090150224
+    }
+  },
+  "MAE_by_elevation": {
+    "3800-4500 m": {
+      "Persistence": 0.1835884721228129,
+      "Climatology": 0.21116456380087625,
+      "GBM": 0.1621800912426622,
+      "GBM + neighbours": 0.15765129768681355,
+      "LSTM (5-seed ensemble)": 0.1525244823642223,
+      "ST-GNN (5-seed ensemble)": 0.13865639173193625
+    },
+    "4500-5200 m": {
+      "Persistence": 0.18938672724236216,
+      "Climatology": 0.206304938817413,
+      "GBM": 0.16032992164844934,
+      "GBM + neighbours": 0.15872997935696417,
+      "LSTM (5-seed ensemble)": 0.15462069554029673,
+      "ST-GNN (5-seed ensemble)": 0.1454189374359111
+    },
+    "5200-5900 m": {
+      "Persistence": 0.1395730146694125,
+      "Climatology": 0.1637746644705404,
+      "GBM": 0.1253884859370831,
+      "GBM + neighbours": 0.1221374714880853,
+      "LSTM (5-seed ensemble)": 0.125088558317089,
+      "ST-GNN (5-seed ensemble)": 0.11615545763032818
+    },
+    "5900-7100 m": {
+      "Persistence": 0.08512238177401564,
+      "Climatology": 0.11745756657288106,
+      "GBM": 0.08489881678734267,
+      "GBM + neighbours": 0.08121906812633374,
+      "LSTM (5-seed ensemble)": 0.09088969314393584,
+      "ST-GNN (5-seed ensemble)": 0.08465316193218558
+    }
+  }
+}
