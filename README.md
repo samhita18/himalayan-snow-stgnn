@@ -1,5 +1,7 @@
 # Himalayan snow & ice forecasting with a spatio-temporal GNN
 
+[![tests](https://github.com/samhita18/himalayan-snow-stgnn/actions/workflows/tests.yml/badge.svg)](https://github.com/samhita18/himalayan-snow-stgnn/actions/workflows/tests.yml)
+
 Forecasts **next month's snow/ice cover** for every 1 km patch around the **Gangotri glacier** (Uttarakhand,
 India) from real Sentinel-2 satellite observations, and checks honestly whether a graph neural network
 beats simpler models.
